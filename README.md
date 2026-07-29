@@ -53,7 +53,6 @@ PayFlow is a secure digital wallet and banking web application built using **Jav
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
 
 ### Backend
 - Java
