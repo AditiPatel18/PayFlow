@@ -1,0 +1,16 @@
+/build/
+/dist/
+/nbproject/private/
+/*.class
+/*.war
+/*.jar
+
+*.log
+
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+node_modules/
